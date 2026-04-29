@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libFuzzer",
+        "License": "Apache-2.0 WITH LLVM-exception",
+        "License File": "../LICENSE.TXT",
+        "Version Number": "bea408a6e01f0f7e6c82a43121fe3af4506c932e",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/compiler-rt/lib/fuzzer.git@bea408a6e01f0f7e6c82a43121fe3af4506c932e",
+        "Description": "第三方软件libFuzzer，覆盖率引导模糊测试库"
+    }
+]
